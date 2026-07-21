@@ -36,12 +36,12 @@ End-to-end Netflix content analysis dashboard built with Python and Tableau Publ
 6. Exploded `country` into `netflix_countries.csv` (one row per country)
 
 ## 📁 Repository Structure
-netflix-content-analytics/
+Netflix-Content-Analytics-Dashboard/
 ├── clean_netflix.py
 ├── netflix_clean.csv
 ├── netflix_genres.csv
 ├── netflix_countries.csv
-├── netflix_dashboard.twbx
+├── netflix_content_analytics_dashboard.twbx
 ├── screenshots/
 │   ├── overview.png
 │   ├── geography.png
